@@ -1,0 +1,1 @@
+{"description":"BTC Ledger bot: trade 14 altcoins against BTC on 15-minute candles, keep the most BTC","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"btc-ledger-bot","scripts":{"backtest":"node main.ts --backtest","start":"node main.ts"},"type":"module","version":"1.0.0"}
